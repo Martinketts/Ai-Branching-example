@@ -536,7 +536,7 @@ const FORKING_ENDINGS = {
   end_steward: {
     tier: "good",
     title: "Trusted Steward",
-    body: "Meridian turns the corner. A just culture surfaced the safety risk, the whistleblower channel held, and a defended EMS positions the firm as a credible long-term operator. Calderon's board sees a COO who can pair ethics with performance — and the integration becomes the template for the group.",
+    body: "Meridian turns the corner. A just culture surfaced the safety risk, the whistleblower channel held, and a defended EMS positions the firm as a credible long-term operator. Calderon's board sees a COO who can pair ethics with performance — and the integration becomes the template for the group. Meridian turns the corner. A just culture surfaced the safety risk, the whistleblower channel held, and a defended EMS positions the firm as a credible long-term operator. Calderon's board sees a COO who can pair ethics with performance — and the integration becomes the template for the group. Meridian turns the corner. A just culture surfaced the safety risk, the whistleblower channel held, and a defended EMS positions the firm as a credible long-term operator. Calderon's board sees a COO who can pair ethics with performance — and the integration becomes the template for the group.",
   },
   end_balanced: {
     tier: "moderate",
